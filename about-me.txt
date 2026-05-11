@@ -1,0 +1,12 @@
+Name: Faith Kihara
+University: Machakos University
+Course: cloud computing And informtion security
+why intrested in cloud: its my career path
+
+
+	QUESTION 5 ANSWER
+
+3 Things to Check if a Cloud Server Becomes Inaccessible
+Network connectivity – Check if the server’s network interface, firewall rules, or security groups allow access.
+Server status – Verify if the server is running or has crashed/rebooted unexpectedly.
+Credentials and permissions – Ensure the SSH keys, passwords, or IAM roles used to access the server are correct and active.
