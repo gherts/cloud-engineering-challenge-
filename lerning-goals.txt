@@ -1,0 +1,35 @@
+CAREER GOALS
+
+ Cloud Architecture & Engineering
+Goal: Design, implement, and maintain cloud infrastructure solutions.
+Examples: Becoming a Cloud Solutions Architect, Cloud Engineer, or DevOps Engineer.
+Key Objective: Ensure scalable, secure, and cost-efficient cloud deployments.
+
+ Cloud Security & Compliance
+Goal: Protect cloud environments from security threats.
+Examples: Cloud Security Specialist, Compliance Analyst.
+Key Objective: Implement best practices, monitor threats, and maintain regulatory compliance (e.g., GDPR, HIPAA)
+
+ Cloud Migration & Optimization
+Goal: Move on-premise systems to the cloud efficiently.
+Examples: Cloud Migration Specialist, Cloud Consultant.
+Key Objective: Reduce costs, improve performance, and ensure minimal downtime.
+
+LEARNING AREAS
+
+Cloud Platforms
+AWS, Microsoft Azure, Google Cloud Platform (GCP) – understand services, pricing, and architecture.
+Learn compute (EC2/VMs), storage (S3/Blob), networking, databases, and serverless offerings.
+
+ Networking & Security
+VPCs, subnets, firewalls, VPNs.
+Identity & Access Management (IAM), encryption, security policies.
+Compliance standards and best practices.
+
+ Programming & Scripting
+Languages: Python, Java, Go, or PowerShell for automation.
+Infrastructure as Code (IaC) tools: Terraform, CloudFormation, Ansible.
+
+
+Cloud billing and cost monitoring.
+Performance tuning and auto-scaling
