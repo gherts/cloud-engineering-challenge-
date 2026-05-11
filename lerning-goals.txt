@@ -33,3 +33,7 @@ Infrastructure as Code (IaC) tools: Terraform, CloudFormation, Ansible.
 
 Cloud billing and cost monitoring.
 Performance tuning and auto-scaling
+
+
+What cloud role would you like in the future? 
+cloud Security Specialist
